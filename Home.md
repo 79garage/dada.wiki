@@ -1,5 +1,7 @@
 # Dada Wiki
 
+![Dada workflow: plan, code, verify](https://github.com/user-attachments/assets/d7a3e983-45c7-44fa-8a0a-eb90c20d9001)
+
 [English](#english) · [ภาษาไทย](#thai)
 
 ## English
