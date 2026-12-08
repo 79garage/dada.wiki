@@ -16,11 +16,9 @@ Dada is a set of workflows for AI coding assistants such as Codex, Claude Code, 
 - **[See what’s new](https://github.com/79garage/dada/releases/latest)** · The latest release and what changed.
 - **[Report a problem or suggest an improvement](https://github.com/79garage/dada/issues)** · Include the assistant you used, your Dada version, and what happened.
 
-### How Dada chooses checks
+### Choosing tests
 
-A version bump and a change to who can access company data call for different checks. Dada reviews what changed and what the project requires. If the project or CI requires the full test suite, that requirement still applies.
-
-For changes to company access rules, check that the API rejects a request from another company and that the stored data stays unchanged.
+[See how Dada chooses tests](https://github.com/79garage/dada/wiki/Choosing-Tests#english) for a version bump, an access-rule change, or work that uses a database.
 
 ---
 
@@ -36,11 +34,9 @@ Dada คือชุดขั้นตอนการทำงานสำหร
 - **[ดูรุ่นล่าสุด](https://github.com/79garage/dada/releases/latest)** · อ่านว่ารุ่นนี้เพิ่มหรือแก้อะไร
 - **[แจ้งปัญหาหรือเสนอไอเดีย](https://github.com/79garage/dada/issues)** · ระบุผู้ช่วย AI ที่ใช้ รุ่นของ Dada และสิ่งที่เกิดขึ้น
 
-### Dada เลือกเทสต์อย่างไร
+### เลือกเทสต์ตามสิ่งที่เปลี่ยน
 
-ถ้าแก้แค่เลขเวอร์ชัน Dada จะดูว่าส่วนที่เปลี่ยนกระทบอะไรและโครงการกำหนดให้ตรวจแบบไหน ถ้าโครงการหรือ CI กำหนดให้รันเทสต์เต็มชุด ก็ยังต้องรันตามเกณฑ์นั้น
-
-ถ้าแก้กฎการเข้าถึงข้อมูลบริษัท ให้ตรวจว่า API ปฏิเสธคำขอจากอีกบริษัท และข้อมูลที่บันทึกไว้ยังเหมือนเดิม
+[ดูตัวอย่างการเลือกเทสต์](https://github.com/79garage/dada/wiki/Choosing-Tests#thai) เมื่อเปลี่ยนเลขรุ่น แก้กฎการเข้าถึงข้อมูล หรือทำงานที่ใช้ฐานข้อมูล
 
 ---
 
