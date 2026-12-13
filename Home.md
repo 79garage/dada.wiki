@@ -8,10 +8,11 @@
 
 **Start with one Dada skill.** In OpenBot, ask the new agent to install and enable `dada` from the shared library and use it automatically for software work. Then try “Review the latest change and show a failing example without editing files.”
 
-Dada is a set of workflows for AI coding assistants such as Codex, Claude Code, and Cursor. It helps you settle important decisions up front, choose tests based on what changed, and see what was verified before calling the work done.
+Dada checks what already works before adding code. For a focused review, try “Find temporary fixes and show which ones have no trigger for revisiting them. Leave files unchanged.” The [review guide](https://github.com/79garage/dada/blob/main/standalone/dada/references/review.md) comes with the skill.
 
 ### Start here
 
+- **[Download dada-0.0.3.zip](https://github.com/79garage/dada/releases/download/skill-v0.0.3/dada-0.0.3.zip)** · Verify the [SHA-256](https://github.com/79garage/dada/releases/download/skill-v0.0.3/dada-0.0.3.zip.sha256) before extracting. The setup helper can back up and upgrade an unmodified 0.0.1 or 0.0.2 installation.
 - **[Install the standalone skill](https://github.com/79garage/dada/tree/main/standalone)** · Setup, optional local tools and rollback.
 - **[Existing plugin users](https://github.com/79garage/dada/blob/main/PLUGIN.md)** · Multi-skill commands and hooks.
 - **[See what’s new](https://github.com/79garage/dada/releases/latest)** · The latest release and what changed.
@@ -27,10 +28,11 @@ Dada is a set of workflows for AI coding assistants such as Codex, Claude Code, 
 
 **เริ่มด้วยสกิลเดียว** ใน OpenBot ที่มีสกิลกลางแล้ว ให้พิมพ์ “ติดตั้งและเปิดใช้สกิล dada จากคลังกลางให้ตัวเอง ตั้งให้ใช้กับงานโค้ดอัตโนมัติในพื้นที่ของ Agent นี้” จากนั้นลองสั่ง “ตรวจโค้ดที่เปลี่ยนล่าสุด บอกบรรทัดและตัวอย่างที่ผิด ห้ามแก้ไฟล์”
 
-Dada คือชุดขั้นตอนการทำงานสำหรับผู้ช่วยเขียนโค้ด AI เช่น Codex, Claude Code และ Cursor ช่วยรวบคำถามสำคัญไว้ก่อนเริ่มแก้ เลือกเทสต์จากสิ่งที่เปลี่ยน และบอกว่าตรวจอะไรผ่านหรือยังตรวจไม่ได้ก่อนปิดงาน
+Dada ตรวจว่าระบบเดิมทำอะไรได้แล้วบ้างก่อนเพิ่มโค้ด ลองสั่งว่า “หาจุดที่แก้ไว้ชั่วคราว บอกว่าจุดไหนยังไม่มีเงื่อนไขให้กลับมาแก้ ห้ามแก้ไฟล์” [เกณฑ์รีวิว](https://github.com/79garage/dada/blob/main/standalone/dada/references/review.md)อยู่ในสกิลเดียวกัน
 
 ### เริ่มใช้งาน
 
+- **[ดาวน์โหลด dada-0.0.3.zip](https://github.com/79garage/dada/releases/download/skill-v0.0.3/dada-0.0.3.zip)** · ตรวจ[ค่า SHA-256](https://github.com/79garage/dada/releases/download/skill-v0.0.3/dada-0.0.3.zip.sha256) ก่อนแตกไฟล์ ตัวช่วยติดตั้งสำรองและอัปเกรดจากรุ่น 0.0.1 หรือ 0.0.2 ที่ยังไม่ได้แก้ไขได้
 - **[ติดตั้งสกิลเดียว](https://github.com/79garage/dada/blob/main/standalone/README.md#thai)** · วิธีเริ่มใช้ เครื่องมือเสริม และการย้อนรุ่น
 - **[คู่มือปลั๊กอินเดิม](https://github.com/79garage/dada/blob/main/PLUGIN.th.md)** · สำหรับผู้ใช้ชุดหลายสกิล
 - **[ดูรุ่นล่าสุด](https://github.com/79garage/dada/releases/latest)** · อ่านว่ารุ่นนี้เพิ่มหรือแก้อะไร
